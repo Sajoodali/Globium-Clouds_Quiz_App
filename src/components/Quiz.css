@@ -4,19 +4,17 @@
 }
 
 .container {
-  /* height: ; */
   width: 75%;
-  margin: auto;
-  margin-top: 40px;
-  margin-bottom: 40px;
+  margin: 40px auto;
   background: #fff;
   color: black;
   display: flex;
   flex-direction: column;
   gap: 15px;
   border-radius: 50px;
-  padding: 30px 50px;
+  padding: 30px 50px 30px 50px;
   padding-top: 0;
+  user-select: none;
 }
 
 .container h1 {
@@ -60,11 +58,9 @@
 .container ul li {
   display: flex;
   flex: 0 0 45%;
-  padding: 10px;
+  padding: 10px 15px;
   align-items: center;
   height: 70px;
-  width: 50%;
-  padding-left: 15px;
   border: 1px solid #d9d9d9;
   border-radius: 8px;
   margin: 20px 20px 20px 0;
@@ -138,8 +134,6 @@
   transition: width 0.3s ease-in-out;
 }
 
-/* ======================= */
-
 .meter-wrapper {
   margin-top: 20px;
 }
@@ -172,4 +166,84 @@
 
 .green {
   background-color: #6c6;
+}
+
+.timer {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+  text-align: right;
+}
+
+/* =============== RESPONSIVE STYLING =============== */
+
+@media (max-width: 1024px) {
+  .container {
+    width: 90%;
+    padding: 25px 30px;
+    text-align: center;
+  }
+
+  .container h1 {
+    font-size: 35px;
+  }
+
+  .container h2 {
+    font-size: 24px;
+  }
+
+  .container ul li {
+    flex: 0 0 100%;
+    font-size: 18px;
+    height: auto;
+    margin: 10px 0;
+  }
+
+  .container button {
+    width: 100%;
+  }
+
+  .container .message {
+    font-size: 28px;
+  }
+
+  .meter-labels span {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+  }
+
+  .container h1 {
+    font-size: 28px;
+  }
+
+  .container h2 {
+    font-size: 20px;
+  }
+
+  .container .star {
+    font-size: 20px;
+    width: 100px;
+  }
+
+  .container ul li {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .container button {
+    font-size: 18px;
+    padding: 18px;
+  }
+
+  .container .message {
+    font-size: 24px;
+  }
 }
